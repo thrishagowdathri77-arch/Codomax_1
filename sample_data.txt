@@ -1,0 +1,10 @@
+Student Name: Rahul
+Subject 1: 95
+Subject 2: 85
+Subject 3: 90
+
+Expected Results:
+Total Marks: 270
+Average Marks: 90
+Grade: A+
+Result: PASS
